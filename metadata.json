@@ -1,0 +1,6 @@
+{
+  "name": "Module 5 ML Studio",
+  "description": "Dashboard multi-model TensorFlow.js interaktif yang menggabungkan Image Classification (MobileNetV2), Text Classification (Sentiment), Tabular Classification (Adult Income), dan Bonus Benchmark Lab.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
